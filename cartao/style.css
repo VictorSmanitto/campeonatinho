@@ -1,0 +1,47 @@
+body{
+    background-color: lightgray;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+}
+
+h1{
+    color: aqua;
+    text-transform: uppercase;
+    font-size: 30px;
+
+    text-align: center;
+}
+img{
+    margin-top: 50px;
+    width: 200px;
+    height: 200px;
+    margin-left: 500px;
+    text-align: center;
+    align-items: center;
+    margin-bottom: 50px;
+    border-radius: 50%;
+    border: 10px solid red;
+}
+.card{
+    background-color: white;
+    border-radius: 15px;
+    margin: 10px;
+    padding: 15px;
+}
+ul{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+a{
+    margin-top: 50px;
+    text-decoration: none;
+    color: red;
+    transition: 0.3s;
+    
+}
+a:hover{
+    color: blue;
+}
+ul{
+    list-style: none;
+}

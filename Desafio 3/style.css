@@ -1,0 +1,60 @@
+body{
+    background-color: green;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+    color: yellow;
+}
+nav{
+    background-color: darkblue;
+    color: cyan;
+}
+a:hover{
+    border-radius: 10px;
+    text-decoration: none;
+    color:purple;
+    background-color: black;
+}
+.container {
+    width: max-content;
+    margin: auto;
+    overflow: hidden;
+}
+img{
+    width: 100%;
+    object-fit: cover;
+}
+.card{
+    margin-top: 30px;
+    width: 300px;
+    background-color: white;
+    padding: 15px;
+    border: 10px solid red;
+    border-radius: 20px;
+
+    display: inline-block;
+}
+
+.card:hover{
+    background-color: purple;
+    border: 20px solid brown;
+}
+
+footer{
+    background-color: aquamarine;
+    border-radius: 20px;
+    text-align: center;
+}
+
+
+#hero{
+    background-color: black;
+    color: cadetblue;
+    padding: 10px;
+}
+
+#hero .container{
+    float: left;
+}
